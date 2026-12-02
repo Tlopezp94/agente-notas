@@ -1,0 +1,7 @@
+# La clave nunca va en el repositorio
+.env
+*.env
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

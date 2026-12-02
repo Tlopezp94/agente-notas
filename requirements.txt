@@ -1,0 +1,2 @@
+# Solo hace falta para el modo "openai". El modo simulado no necesita nada.
+openai>=1.0
