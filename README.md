@@ -64,3 +64,7 @@ Comprueban la búsqueda (con tildes y mayúsculas), que no se pueda leer fuera d
 
 - La búsqueda es por palabras sueltas (no usa embeddings), así que es sencilla a propósito.
 - Las notas se leen enteras: no está pensado para carpetas enormes.
+
+## Autora
+
+Hecho por [Tamara López](https://tamaralopezperez.com): webs, posicionamiento y automatizaciones para autónomos y pequeños negocios.
